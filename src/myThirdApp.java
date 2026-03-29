@@ -1,0 +1,86 @@
+package pl.pp;
+
+import java.util.Scanner;
+
+public class myThirdApp {
+    public static void main(String[] args) {
+
+        Scanner scanner = new Scanner(System.in);
+
+
+        System.out.println("Enter a number greater than 100:");
+        double number1 = scanner.nextDouble();
+        while (number1 <= 100) {
+            System.out.println("The number is not greater than 100, enter again:");
+            number1 = scanner.nextDouble();
+        }
+        System.out.println("Thank you! You’ve entered: " + number1);
+
+
+        double number2;
+        do {
+            System.out.println("Enter a number greater than 200:");
+            number2 = scanner.nextDouble();
+        } while (number2 <= 200);
+        System.out.println("Thank you! You’ve entered: " + number2);
+
+
+        int wynik = 0;
+        for (int i = 1; i <= 10; i++) {
+            wynik += i;
+            System.out.println("Iteration no. " + i + " in the for loop, and the result (wynik) = " + wynik);
+        }
+
+
+        System.out.println("Enter the value of x: ");
+        double x = scanner.nextDouble();
+        System.out.println("Enter the value of y: ");
+        double y = scanner.nextDouble();
+
+        if (x > y) {
+            System.out.println("x is greater than y");
+        } else if (x < y) {
+            System.out.println("x is smaller than y");
+        } else {
+            System.out.println("x equals y");
+        }
+
+
+        while (true) {
+            System.out.println("Enter -1 to exit Task 1 part:");
+            double input = scanner.nextDouble();
+            if (input == -1) {
+                System.out.println("Exiting Task 1...");
+                break;
+            }
+        }
+
+        while (true) {
+            System.out.println("Enter number of days (<=0 to exit):");
+            int days = scanner.nextInt();
+            if (days <= 0) {
+                System.out.println("Exiting days to weeks task...");
+                break;
+            }
+            int weeks = days / 7;
+            int remainingDays = days % 7;
+            System.out.println(days + " days is " + weeks + " weeks and " + remainingDays + " days");
+        }
+
+
+        while (true) {
+            System.out.println("Enter temperature in Celsius (-1 to exit):");
+            double celsius = scanner.nextDouble();
+            if (celsius == -1) {
+                System.out.println("Exiting temperature task...");
+                break;
+            }
+            double fahrenheit = 1.8 * celsius + 32.0;
+            double kelvin = celsius + 273.16;
+            System.out.printf("Celsius: %.2f | Fahrenheit: %.2f | Kelvin: %.2f\n", celsius, fahrenheit, kelvin);
+        }
+
+        scanner.close();
+        System.out.println("Program finished. Goodbye!");
+    }
+}
