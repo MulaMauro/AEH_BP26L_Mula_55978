@@ -1,3 +1,5 @@
+import java.util.*;
+
 public class myTenthApp {
 
     public static void main(String[] args) {
@@ -19,14 +21,14 @@ public class myTenthApp {
         int negativeCount = 0;
         int positiveSum = 0;
 
-        for (int number : input) {
+        for (var element : input) {
 
-            if (number < 0) {
+            if (element < 0) {
                 negativeCount++;
             }
 
-            if (number > 0) {
-                positiveSum += number;
+            if (element > 0) {
+                positiveSum += element;
             }
         }
 
